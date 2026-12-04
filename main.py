@@ -3,6 +3,7 @@ from template.main import main as template
 from template.main import main as template
 from day_1.main import main as day1
 from day_2.main import main as day2
+from day_3.main import main as day3
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--day", help="day to execute")
@@ -14,6 +15,7 @@ def main(day: int):
         "0": template,
         "1": day1,
         "2": day2,
+        "3": day3,
     }
 
     days[day]()
